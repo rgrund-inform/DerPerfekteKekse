@@ -271,14 +271,15 @@ zeichnung('matrix', (el) => {
   const svg = d3.select(el).append('svg').attr('role', 'img')
     .attr('aria-label', 'Matrix der Zusammenhänge zwischen je zwei Keksen');
   const tip = hinweis(el);
-  const lab = svg.append('g').selectAll('text').data(RANGLISTE).join('text').text((d) => `${d.keks} ${d.name}`);
+  const lab = svg.append('g').selectAll('text').data(RANGLISTE).join('text').text((d) => d.name);
   const links = d3.max(lab.nodes(), (n) => n.getComputedTextLength()) + 8;
   const z = Math.max(18, Math.min(46, (W - links) / 9));
-  const kopf = 18;
+  // Spaltenköpfe: Keksnamen senkrecht, von unten nach oben gelesen.
+  const spalten = svg.append('g').selectAll('text').data(RANGLISTE).join('text').text((d) => d.name);
+  const kopf = d3.max(spalten.nodes(), (n) => n.getComputedTextLength()) + 8;
+  spalten.attr('dy', '.35em').attr('transform', (d, i) => `translate(${links + i * z + z / 2},${kopf - 6}) rotate(-90)`);
   lab.attr('x', 0).attr('y', (d, i) => kopf + i * z + z / 2).attr('dy', '.35em');
   svg.attr('width', links + 9 * z).attr('height', kopf + 9 * z);
-  svg.append('g').selectAll('text').data(RANGLISTE).join('text').attr('class', 'kx-dim')
-    .attr('x', (d, i) => links + i * z + z / 2).attr('y', 12).attr('text-anchor', 'middle').text((d) => d.keks);
   const felder = [];
   RANGLISTE.forEach((a, i) => RANGLISTE.forEach((b, j) => { if (i !== j) felder.push({ i, j, a, b, p: hol(a.keks, b.keks) }); }));
   const g = svg.append('g').selectAll('g').data(felder).join('g').attr('class', 'kx-cell')
