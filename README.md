@@ -14,7 +14,9 @@ Auswertungen der jährlichen Keks-Verkostung als statische Seiten, ein Ordner je
 
 ## Ansehen
 
-`2026/index.html` im Browser öffnen. Die Seite lädt d3 von cdnjs und braucht dafür Internet.
+Online: https://rgrund-inform.github.io/DerPerfekteKekse/ (Report 2026: https://rgrund-inform.github.io/DerPerfekteKekse/2026/). GitHub Pages veröffentlicht den Stand von `main`.
+
+Lokal: `2026/index.html` im Browser öffnen. Die Seite lädt d3 von cdnjs und braucht dafür Internet.
 
 ## Daten neu berechnen
 
