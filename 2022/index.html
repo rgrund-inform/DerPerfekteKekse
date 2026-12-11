@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der perfekte Keks 2022</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='50' font-size='70' text-anchor='middle' dominant-baseline='central'%3E🍪%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<!-- Erzeugt von auswertung.py aus vorlagen/jahr.html, nicht von Hand ändern. -->
+<main class="kx">
+  <header>
+    <p class="kx-note"><a href="../2016/">← 2016</a> · <a href="../">Alle Jahre</a> · <a href="../2023/">2023 →</a></p>
+    <h1 class="kx-h1">Der perfekte Keks 2022</h1>
+    <p class="kx-lead" data-text="lead">—</p>
+  </header>
+
+  <section class="kx-sec" id="rangliste">
+    <h2 class="kx-h2">Wer hat wie viele Punkte geholt?</h2>
+    <p class="kx-p" data-text="rangliste">—</p>
+    <p class="kx-note" data-text="hinweis"></p>
+    <div class="kx-card"><div class="kx-chart" data-draw="balken">—</div></div>
+  </section>
+
+  <section class="kx-sec" id="stimmen">
+    <h2 class="kx-h2">Wie einig waren sich die Bögen bei jedem Keks?</h2>
+    <p class="kx-p" data-text="stimmen">—</p>
+    <div class="kx-card">
+      <ul class="kx-legend"><li><span class="kx-sw"></span>eine Stimme</li><li><span class="kx-tick"></span><span data-text="legende_mittel">—</span></li><li data-text="legende_streuung">—</li></ul>
+      <div class="kx-chart" data-draw="streifen">—</div>
+      <p class="kx-note">Mit dem Zeiger auf einer Stimme erscheinen alle Stimmen desselben Bogens.</p>
+    </div>
+  </section>
+
+  <section class="kx-sec" id="fans">
+    <h2 class="kx-h2">Welche Kekse aus der unteren Hälfte haben trotzdem Fans?</h2>
+    <p class="kx-p" data-text="fans">—</p>
+    <div class="kx-card kx-scroll">
+      <table class="kx-table">
+        <thead><tr><th>Keks</th><th class="kx-num">Gesamtplatz</th><th class="kx-num" data-text="fans_punkte">—</th><th class="kx-num">Fans</th><th data-text="fans_wer">—</th></tr></thead>
+        <tbody data-draw="fans"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="kx-sec" id="karte">
+    <h2 class="kx-h2">Gibt es Geschmacksgruppen?</h2>
+    <p class="kx-p" data-text="karte">—</p>
+    <div class="kx-card">
+      <ul class="kx-legend"><li><span class="kx-sw"></span>Mehrheit</li><li data-nur="Gegenstimmen"><span class="kx-sw kx-zwei"></span>Gegenstimmen</li></ul>
+      <p class="kx-center" data-draw="achse" data-seite="y-plus">—</p>
+      <div class="kx-chart" data-draw="karte">—</div>
+      <p class="kx-center" data-draw="achse" data-seite="y-minus">—</p>
+      <div class="kx-axis"><span data-draw="achse" data-seite="x-minus">—</span><span data-draw="achse" data-seite="x-plus">—</span></div>
+      <p class="kx-note" data-text="karte_hinweis">—</p>
+    </div>
+  </section>
+
+  <section class="kx-sec" id="paare">
+    <h2 class="kx-h2">Wer Keks A mag, mag auch Keks B?</h2>
+    <p class="kx-p" data-text="paare">—</p>
+    <div class="kx-card">
+      <ul class="kx-legend"><li><span class="kx-sw kx-sq"></span>werden zusammen gemocht</li><li><span class="kx-sw kx-sq kx-zwei"></span>entweder-oder</li></ul>
+      <div class="kx-two">
+        <div class="kx-chart" data-draw="matrix">—</div>
+        <div class="kx-sec">
+          <select class="kx-select" id="paarwahl" data-draw="paarwahl" aria-label="Keks-Paar auswählen"></select>
+          <div class="kx-chart" data-draw="paar">—</div>
+          <p class="kx-note" data-draw="paartext">—</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kx-sec" id="einordnung">
+    <h2 class="kx-h2">Wie belastbar ist das alles?</h2>
+    <div class="kx-sec" data-text="einordnung">—</div>
+  </section>
+
+  <footer class="kx-note" data-text="fuss">—</footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="daten.js"></script>
+<script src="../report.js"></script>
+</body>
+</html>

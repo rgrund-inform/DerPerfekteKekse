@@ -72,5 +72,8 @@ a:focus-visible, select:focus-visible { outline: 2px solid var(--reihe-1); outli
 .kx-select { font: inherit; color: var(--text); background-color: var(--karte); border: 1px solid var(--achse); border-radius: 6px; padding: 6px 8px; width: 100%; }
 
 .kx-jahre { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; }
-.kx-jahre a { display: block; padding: 1rem 1.25rem; background: var(--karte); border: 1px solid var(--linie); border-radius: 10px; text-decoration: none; color: var(--text); font-weight: 600; }
+.kx-jahre a { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; padding: 1rem 1.25rem; background: var(--karte); border: 1px solid var(--linie); border-radius: 10px; text-decoration: none; color: var(--text); }
+.kx-jahr { font-weight: 650; font-variant-numeric: tabular-nums; }
+.kx-sieger { flex: 1 1 14rem; }
+.kx-umfang { color: var(--text-leise); font-size: .8125rem; }
 .kx-jahre a:hover { border-color: var(--reihe-1); }
